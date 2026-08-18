@@ -1,0 +1,31 @@
+# Environment & Secrets
+.env
+.env.*
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs & Temp files
+logs/
+*.log
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# (선택) 대용량 원본 데이터 파일 제외 시
+# app/datas/*.csv
+# app/datas/*.zip
